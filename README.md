@@ -29,7 +29,7 @@ Desenvolvo projetos em Java e páginas com HTML e CSS, e também trabalho com te
 - [SistemaProvas](https://github.com/Gielsson/SistemaProvas) — sistema de provas em Java.
 - [ClinicaUece](https://github.com/Gielsson/ClinicaUece) — sistema de gestão de clínica em Java.
 - [Gorilla-king-barber](https://github.com/Gielsson/Gorilla-king-barber) — site para uma barbearia.
-- [LojaVitual](https://github.com/Gielsson/LojaVitual) — projeto de loja virtual.
+- [LojaVirtual](https://github.com/Gielsson/LojaVirtual) — projeto de loja virtual.
 
 
 ## Idiomas
