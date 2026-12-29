@@ -2,11 +2,7 @@
 
 Estudante de Ciência da Computação na UECE e estagiário de QA e cibersegurança no GESAD, em Fortaleza, CE.
 
-## O que eu faço
-
-No GESAD, trabalho com testes manuais e automatizados com Cypress no projeto InovaUECE. Registro bugs, melhorias e casos de teste no ClickUp (antes, no Jira), com evidências e passos claros para reproduzir cada problema.
-
-Meu diferencial é o olhar de QA: antes de considerar um produto pronto, eu confiro o checklist, testo os caminhos principais e procuro onde ele pode quebrar ou fazer o cliente desistir — por exemplo, um botão que não responde, um formulário confuso ou um fluxo de compra que trava.
+Meu diferencial é o olhar de QA: antes de considerar um produto pronto, eu confiro o checklist, testo os caminhos principais e procuro onde ele pode quebrar ou fazer o cliente desistir — por exemplo, um botão que não responde, um formulário confuso ou um fluxo de compra que trava. Quando encontro um problema, registro com evidência e passos claros para reproduzir.
 
 ## Habilidades
 
