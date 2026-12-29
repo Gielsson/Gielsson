@@ -6,7 +6,7 @@ Desenvolvo projetos em Java e páginas com HTML e CSS, e também trabalho com te
 
 ## Portfólio de QA
 
-- [Amostra de relatório de bug — QA](https://github.com/Gielsson/Gielsson/blob/main/amostra-relatorio-bug-qa-gielsson.pdf) — amostra fictícia de formato, criada para mostrar como organizo um relatório de bug (passos, resultado esperado e obtido, evidência e severidade). Não é um caso real de cliente.
+- Amostra de relatório de bug — QA: amostra fictícia de formato, criada para mostrar como organizo um relatório de bug (passos, resultado esperado e obtido, evidência e severidade). Não é um caso real de cliente.
 
 ## Habilidades
 
